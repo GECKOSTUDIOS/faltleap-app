@@ -1,0 +1,27 @@
+# Environment & Sensitive Data
+.env
+
+# Composer
+/vendor/
+composer.lock
+
+# Storage
+/storage/*
+!/storage/.gitkeep
+
+# Models (auto-generated, optional - you can commit them if you prefer)
+# /models/*.model.php
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

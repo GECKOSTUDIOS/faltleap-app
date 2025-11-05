@@ -1,0 +1,40 @@
+{
+    "name": "faltleap/app",
+    "description": "Application skeleton for Falt Leap Framework",
+    "type": "project",
+    "license": "BSD-3-Clause",
+    "keywords": [
+        "faltleap",
+        "skeleton",
+        "application",
+        "postgresql",
+        "framework"
+    ],
+    "require": {
+        "php": "^8.0",
+        "faltleap/core": "^0.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\Controllers\\": "app/",
+            "App\\Middleware\\": "middleware/"
+        },
+        "classmap": [
+            "models/"
+        ]
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "scripts": {
+        "post-create-project-cmd": [
+            "@php -r \"copy('.env.example', '.env');\"",
+            "@php -r \"echo '\\n✅ Application created successfully!\\n';\"",
+            "@php -r \"echo '\\n📝 Next steps:\\n';\"",
+            "@php -r \"echo '  1. Edit .env with your database credentials\\n';\"",
+            "@php -r \"echo '  2. Create your database schema in PostgreSQL\\n';\"",
+            "@php -r \"echo '  3. Run: php vendor/bin/gen all public\\n';\"",
+            "@php -r \"echo '  4. Start dev server or configure your web server\\n';\"",
+            "@php -r \"echo '\\n📚 See README.md for more information\\n\\n';\""
+        ]
+    }
+}
